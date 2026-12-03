@@ -13,7 +13,7 @@ public class KafkaProducerConfig {
     @Bean
     public NewTopic orderTopic() {
         return TopicBuilder.name(ORDER_TOPIC)
-                .partitions(3)
+                .partitions(1)
                 .replicas(1)
                 .build();
     }
